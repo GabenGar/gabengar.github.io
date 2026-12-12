@@ -38,6 +38,9 @@ jobs:
           cache: npm
           cache-dependency-path: "./todos/package-lock.json"
 
+      - name: Update global npm installation
+        run: "npm install --global npm@12.2.3"
+
       - name: Setup Pages
         id: setup_pages
         uses: actions/configure-pages@v6
