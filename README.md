@@ -12,13 +12,13 @@
 2. Build pages:
    ```sh
    cd todos
-   npx turbo prune frontend
+   npx turbo prune pages
    cd out
    npm ci
-   npm run build-frontend
+   npm run build-pages
    ```
 
-The output will be in `./todos/out/apps/frontend/out`.
+The output will be in `./todos/out/apps/pages/out`.
 
 
 ## Develop
